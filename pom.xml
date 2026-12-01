@@ -87,7 +87,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <aem.sdk.api>2021.9.5852.20210917T073206Z-210800</aem.sdk.api>
-        <aemanalyser.version>1.7.8</aemanalyser.version>
+        <aemanalyser.version>1.7.12</aemanalyser.version>
         <componentGroupName>Valtech AEM SAAS</componentGroupName>
 
         <sonar.organization>valtech-ch</sonar.organization>
@@ -387,7 +387,7 @@
                 <plugin>
                     <groupId>org.codehaus.mojo</groupId>
                     <artifactId>build-helper-maven-plugin</artifactId>
-                    <version>3.6.2</version>
+                    <version>3.8.0</version>
                 </plugin>
                 <!--This plugin's configuration is used to store Eclipse
                     m2e settings only. It has no influence on the Maven build itself. -->
@@ -877,7 +877,7 @@
             <dependency>
                 <groupId>org.junit</groupId>
                 <artifactId>junit-bom</artifactId>
-                <version>5.14.4</version>
+                <version>5.14.5</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
@@ -933,7 +933,7 @@
             <dependency>
                 <groupId>org.junit.jupiter</groupId>
                 <artifactId>junit-jupiter-api</artifactId>
-                <version>5.14.4</version>
+                <version>5.14.5</version>
                 <scope>test</scope>
             </dependency>
             <dependency>
@@ -965,7 +965,7 @@
             <dependency>
                 <groupId>org.apache.commons</groupId>
                 <artifactId>commons-lang3</artifactId>
-                <version>3.21.0</version>
+                <version>3.22.0</version>
                 <scope>provided</scope>
             </dependency>
 
